@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Shooter Game</title>
+  <link rel="stylesheet" href="spaceshooter.css">
+</head>
+<body>
+  <div id="startScreen" class="screen">
+    <div class="startContent">
+      <h1>Space Shooter</h1>
+      <table class="instructionTable">
+        <tr>
+          <th colspan="2">Instructions</th>
+        </tr>
+        <tr>
+          <td>Move</td>
+          <td>Arrow Keys or WASD</td>
+        </tr>
+        <tr>
+          <td>Shoot</td>
+          <td>Spacebar</td>
+        </tr>
+        <tr>
+          <td>Goal</td>
+          <td>Destroy enemies and survive!</td>
+        </tr>
+      </table>
+      <button id="startButton">Start Game </button>
+    </div>
+  </div>
+  <div id="gameContainer">
+    <div id="gameInfo">
+      <h2>Score :
+        <span id="scoreValue">0</span>
+      </h2>
+      <div id="lifeContainer">
+        <span>Lives :</span>
+        <div class="lifeBar">
+          <div id="lifeFill"></div>
+        </div> </div>
+    </div><div id="gameArea">
+      <div id="playerShip"></div>
+    </div> </div> <div id="gameOverScreen" class="screen hidden">
+    <h1>Game Over</h1>
+    <h2>Your Score :
+      <span id="finalScore">0</span>
+    </h2>
+    <button id="restartButton">Restart Game</button>
+  </div><script src="spaceshooter.js"></script>
+</body>
+</html>

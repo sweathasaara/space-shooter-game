@@ -1,0 +1,156 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+  color: white;
+  background: #000000;
+}
+.screen {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom,#000000,#021b1b,#032d2d,#000000);
+}
+.hidden {
+  display: none !important;
+}
+.startContent {
+  text-align: center;
+}
+h1 {
+  font-size: 60px;
+  color: #7fffd4;
+  text-shadow: 0px 0px 10px #00ffaa, 0px 0px 20px #00ffaa;
+}
+.instructionTable {
+  width: 450px;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background:rgba(0, 255, 170, 0.08);
+  border: 1px solid rgba(0, 255, 170, 0.3);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.instructionTable th {
+  padding: 15px;
+  font-size: 24px;
+  background:linear-gradient(to right,#00ffaa,#008f7a);
+  color: white;
+}
+.instructionTable td {
+  padding: 15px;
+  color: white;
+  font-size: 18px;
+  border-bottom:1px solid rgba(255, 255, 255, 0.1);
+}
+.instructionTable tr:hover {
+  background:rgba(0, 255, 170, 0.08);
+}
+button {
+  margin-top: 25px;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 10px;
+  background:linear-gradient( to right, #00ffaa, #008f7a  );
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  transform: scale(1.05);
+  box-shadow:0px 0px 15px #00ffaa;
+}
+#gameContainer {
+  width: 100%;
+  height: 100vh;
+  display: none;
+  flex-direction: column;
+}
+#gameInfo {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 25px;
+  background:linear-gradient(to right, #001414, #032d2d, #001414 );
+  color: #7fffd4;
+  border-bottom: 1px solid #00ffaa;
+}
+#gameArea {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  background-image:linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8) ),url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564");
+  background-size: cover;
+  background-position: center;
+}
+#playerShip {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  clip-path: polygon(50% 0%,0% 100%,100% 100%);
+  background:linear-gradient( to bottom, #7fffd4,#008f7a, #002b2b);
+  box-shadow:0px 0px 15px #00ffaa;
+}
+.bullet {
+  width: 6px;
+  height: 20px;
+  position: absolute;
+  border-radius: 5px;
+  background:linear-gradient(to bottom, #aaffee, #00ffaa  );
+  box-shadow: 0px 0px 10px #00ffaa;
+}
+#lifeContainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  color: #7fffd4;
+}
+.lifeBar {
+  width: 120px;
+  height: 25px;
+  border: 2px solid #7fffd4;
+  border-radius: 6px;
+  padding: 3px;
+  background-color: #111;
+}
+#lifeFill {
+  width: 100%;
+  height: 100%;
+  background:linear-gradient( to right, #00ff66, #00cc44  );
+  border-radius: 4px;
+  transition: 0.3s;
+}
+.enemy {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  border-radius: 12px;
+  background: linear-gradient(to bottom, #5c5c5c, #2f2f2f,#111111  );
+  border: 2px solid #7fffd4;
+  box-shadow: 0px 0px 10px rgba(0, 255, 170, 0.3), inset 0px 0px 8px rgba(255, 255, 255, 0.1);
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 40px;
+  }
+  .instructionTable {
+    width: 90%;
+  }
+  #playerShip {
+    width: 45px;
+    height: 45px;
+  }
+  .enemy {
+    width: 40px;
+    height: 40px;
+  }
+
+}
